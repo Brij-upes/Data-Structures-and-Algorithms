@@ -1,4 +1,4 @@
-# 003 - Longest Common Prefix
+# 004 - Longest Common Prefix
 
 ## Problem
 
